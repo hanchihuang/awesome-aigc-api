@@ -391,6 +391,7 @@
 | **PromptLayer** | 版本管理 | [链接](https://promptlayer.com) |
 | **Langfuse** | 提示追踪 | [GitHub](https://github.com/langfuse/langfuse) |
 | **Promptfoo** | 提示测试 | [GitHub](https://github.com/promptfoo/promptfoo) |
+| **Future AGI** | 评估与护栏 | [GitHub](https://github.com/future-agi/future-agi) |
 
 ### 学习资源
 
