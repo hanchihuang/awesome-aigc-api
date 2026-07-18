@@ -339,6 +339,7 @@
 | **LiteLLM** | 100+ | 开源代理 | 开源免费 |
 | **Helicone** | 50+ | 日志分析 | 免费-$500/月 |
 | **One API** | 主流模型 | 开源自建 | 开源免费 |
+| **JiuRelay** | 20+ (Claude/GPT-4o/Gemini/DeepSeek/GLM/Kimi/Qwen) | 零注册·每小时自动刷新API Key·OpenAI/Anthropic兼容 | 免费 |
 
 ### API 管理
 
