@@ -214,6 +214,7 @@
 | 服务 | 输入类型 | 输出格式 | 定价 | 文档 |
 |------|----------|----------|------|------|
 | **Meshy** | 文本/图像 | GLB, FBX, OBJ | $16/月起 | [文档](https://docs.meshy.ai) |
+| **Luphra** | 文本/草图 | 可编辑3D, STL | Freemium | [文档](https://www.luphra.com/) |
 | **Tripo AI** | 文本/图像 | GLB, OBJ | $9.9/月起 | [文档](https://www.tripo3d.ai) |
 | **Luma AI Genie** | 文本 | GLB | $23.99/月起 | [文档](https://lumalabs.ai/genie) |
 | **Rodin Gen-1** | 文本/图像 | 多格式 | $20/月起 | [文档](https://hyperhuman.deemos.com) |
