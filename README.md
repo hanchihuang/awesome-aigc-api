@@ -339,6 +339,7 @@
 | **LiteLLM** | 100+ | 开源代理 | 开源免费 |
 | **Helicone** | 50+ | 日志分析 | 免费-$500/月 |
 | **One API** | 主流模型 | 开源自建 | 开源免费 |
+| **[AI Panel](https://github.com/ai-dashboad/ai-panel)** | 主流模型 | 开源自托管 AI API 网关 / Token 中转站系统 | 开源免费 |
 
 ### API 管理
 
